@@ -1,0 +1,3 @@
+import pycligui
+
+pycligui.setRequiredSize()
